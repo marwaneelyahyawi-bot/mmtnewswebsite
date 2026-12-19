@@ -1,0 +1,2 @@
+# Task: market-impact analysis
+Explain how ONE economic release (or theme) typically influences ONE market, using the mechanism and the context provided. Use these markdown headings exactly: "### What it measures", "### Why this market cares", "### How a surprise is usually read" (above forecast / below forecast, in general terms, never as an instruction), "### What to watch alongside". Mention what live data is missing, if any. Max 300 words.

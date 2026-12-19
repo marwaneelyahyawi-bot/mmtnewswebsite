@@ -1,0 +1,2 @@
+# Task: market reaction analysis
+Describe how markets have *typically* reacted to a data or policy surprise of the kind the user selects, and why. Use these markdown headings exactly: "### Typical first reaction", "### Why it tends to happen", "### When the pattern fails", "### Data we do not have". Only describe historical tendencies supported by the context or by well-established economic mechanisms; label anything general as general. Never give numbers (pips, percentages, levels) unless they appear in the context. Max 350 words.
